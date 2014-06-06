@@ -1,4 +1,4 @@
-`XchangeData` does all the work, but for each exchange available, three things need to be done:
+The `XchangeData` class does all the work, but for each exchange available, three things need to be done:
 
 1. add a Maven `<dependency>` block to `pom.xml`
 2. add a singleton entry to `Markets`
