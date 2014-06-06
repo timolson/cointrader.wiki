@@ -11,9 +11,9 @@ xchange.bitstamp.rate.period=2
 xchange.bitstamp.listings=BTC.USD
 ```
 
-period is specified in seconds, so in the above example we allow one query every 2 seconds.  listings is comma-separated.
+`period` is specified in seconds, so in the above example we allow one query every 2 seconds.  `listings` is comma-separated.
 
-Some XChange adapters require the most recent trade id or datetime as a parameter, otherwise they report redundant data we've already recorded.  if this is the case, you can create a delegate class helper
+Some XChange adapters require the most recent trade id or datetime as a parameter, otherwise they report redundant data we've already recorded.  If this is the case, you can create a delegate class helper
 
 ```
 xchange.bitfinex.helper.class=BitfinexHelper
@@ -29,6 +29,9 @@ public class BitfinexHelper extends XchangeDataHelperBase
     {
         return new Object[] {lastTradeTime};
     }
+
+    /** option to manipulate the incoming XChange data before it is processed by Coin Trader */
+    public void handleTrades( Trades xchangeTrades ) { }
+    public void handleOrderBook( OrderBook orderBook ) { }
 }
 ```
-
