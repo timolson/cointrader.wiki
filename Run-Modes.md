@@ -5,7 +5,7 @@
 * Interactive Console
  * `./cointrader.sh console`
  * See [[Console Commands]]
-* Persist Data
+* Save Market Data to Database
  * `./cointrader.sh save-data`
 * Report Data Summary
  * `./cointrader.sh report-data`
