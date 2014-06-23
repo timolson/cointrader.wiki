@@ -8,6 +8,6 @@ The Issues tagged "Want Help" are the easier ones to start with: adding exchange
 
 [[Schema Glossary]]
 
-[[How to Add an Exchange]]
+[[How to Add an Exchange|How-to-Add-an-XChange]]
 
 [[How to Add a Command]]
