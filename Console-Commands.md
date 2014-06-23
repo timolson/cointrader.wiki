@@ -1,3 +1,4 @@
+#### Launch Console
 To run the interactive console, type `./cointrader.sh console`.  The console will collect `MarketData` from the `Exchange`s according to the `xchange.*.listings` settings in your `cointrader.properties` configuration, but it will not persist this data to the database.  Instead, use the `save-data` [[run mode|run modes]] to persist data.  When running the console, the `MockOrderService` will be attached to provide fake executions of any orders placed with the buy/sell command. The `MarketData` will be live, but your executions will be simulated.
 
 #### `help [command]`
