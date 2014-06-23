@@ -4,7 +4,7 @@
 ##### Drop and Rebuild Database
 `./cointrader.sh reset-database`
 ##### Interactive Console
-`./cointrader.sh console`
+`./cointrader.sh console`  
 See [[Console Commands]]
 ##### Save Market Data to Database
 `./cointrader.sh save-data`
