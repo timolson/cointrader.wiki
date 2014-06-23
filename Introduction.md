@@ -1,7 +1,7 @@
 Coin Trader
 ===========
 
-Coin Trader is a Java-based backend for trading cryptocurrencies, released under the Apache License.  It brings together:
+Coin Trader is a Java-based backend for trading cryptocurrencies, released under the [Apache License](http://www.apache.org/licenses/LICENSE-2.0).  It brings together:
 * [XChange](https://github.com/timmolter/XChange) for market data, order execution, and account information
 * [Esper](http://esper.codehaus.org/) for querying events
 * [JPA](http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html) / [Hibernate](http://hibernate.org/) for persistence
