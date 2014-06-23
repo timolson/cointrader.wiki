@@ -15,3 +15,5 @@
  2. for example, to run the data collector, invoke
   1. `java -jar code/target/cointrader-0.2-SNAPSHOT-jar-with-dependencies.jar save-data`
 10. If you get errors about "sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target", it is because BTC-e uses an SSL cert whose root CA is not recognized by Java 7.  To fix this problem, run `installCert.sh`
+
+Continue to [[Run Modes]]
