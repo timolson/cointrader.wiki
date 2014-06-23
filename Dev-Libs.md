@@ -15,14 +15,17 @@ WARNING: any object which has been published to Esper MUST NOT BE CHANGED after 
 
 
 ### Guice
-See [[Injection]]  
+The `Context` manages dependency injection with a wrapped implementation of [Guice](https://code.google.com/p/google-guice/) along with the [JSR-330](https://code.google.com/p/google-guice/wiki/JSR330) annotations `@Inject` and `@Singleton`.  Simply use the `@Inject` annotation on fields and constructors, then `attach()` your class to the `Context`.  The `Context` will use its Guice injector to instantiate your attached class and populate the `@Inject`ed fields with other attached members of the Context.
+
 Guice powers the dependency injection performed by the Context, but Coin Trader mostly abuses the Guice model.  The Guice Injector is wrapped by `org.cryptocoinpartners.util.Injector`, but in Coin Trader, the `Context` is really the main actor.  The `Context` acts like a dependency scope and manages the underlying injections dynamically, so you don't have to worry much about Guice.  In your module classes, you might want to access the Injector like this:
+
 ```
 @Inject org.cryptocoinpartners.util.Injector injector;
 private void myFoo() {
   MyClass instance = injector.getInstance(MyClass.class);
 }
 ```
+
 Any module classes attached to a `Context` have bindings created for them (see [Services](#services)) so that subsequently attached classes may access that module by injection.
 
 ### Configuration
