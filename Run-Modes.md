@@ -4,6 +4,7 @@
  * `./cointrader.sh reset-database`
 * Interactive Console
  * `./cointrader.sh console`
+ * See [[Console Commands]]
 * Persist Data
  * `./cointrader.sh save-data`
 * Report Data Summary
