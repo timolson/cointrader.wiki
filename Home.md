@@ -5,12 +5,12 @@ Welcome to the Coin Trader Wiki.  If you don't see what you need here, try searc
 Tim is presenting an introduction to Coin Trader at the San Francisco Bitcoin Devs meetup on June 23rd, 2014 at 20/Mission.  See the [event page](http://www.meetup.com/SF-Bitcoin-Devs/events/187096772/) for more info.
 
 #### Users
-[Apache License](http://www.apache.org/licenses/LICENSE-2.0)  
 [[Introduction]]  
 [[Setup]]  
 [[Run Modes]]  
 [[Console Commands]]  
 [[Credits]]  
+[Apache License](http://www.apache.org/licenses/LICENSE-2.0)  
 
 #### Devs
 [[Schema Glossary]]  
