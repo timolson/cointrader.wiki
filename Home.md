@@ -9,7 +9,7 @@ Tim is presenting an introduction to Coin Trader at the San Francisco Bitcoin De
 [[Introduction]]  
 [[Setup]]  
 [[Run Modes]]  
-[[Commands]]  
+[[Console Commands]]  
 [[Credits]]  
 
 #### Devs
