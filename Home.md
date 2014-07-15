@@ -15,6 +15,7 @@ Tim is presenting an introduction to Coin Trader at the San Francisco Bitcoin De
 #### Devs
 [[Schema Glossary]]  
 [[Development Libraries|dev-libs]]  
+[[The Context Class]]  
 [[Amounts]]  
 [[How to Add an Exchange|How-to-Add-an-XChange]]  
 [[How to Create a Run Mode]]  
