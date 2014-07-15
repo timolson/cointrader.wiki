@@ -1,5 +1,5 @@
 #### Code
-The Issues tagged "Want Help" are the easier ones to start with: adding exchanges, listings, and currencies. `Currency`s are easy; we just need to know the symbol and the smallest settlement unit (e.g. satoshis are 1e-8 and pennies are 0.01).  Adding `Market`s is not difficult either; it is mostly just editing a properties file.  See the Wiki for instructions.  Maintaining the `Listing`s available on each `Market` is also easy; just edit the xchangedata.properties file.
+The Issues tagged "Want Help" are the easier ones to start with: adding exchanges, listings, and currencies. `Currency`s are easy; we just need to know the symbol and the settlement unit (e.g. satoshis are 1e-8 and pennies are 0.01).  Adding `Market`s is not difficult either; it is mostly just editing a properties file.  See the Wiki for instructions.  Maintaining the `Listing`s available on each `Market` is also easy; just edit the xchangedata.properties file.
 
 More ambitious would be to add a new command or data export function.
 
