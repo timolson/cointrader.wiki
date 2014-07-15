@@ -9,4 +9,4 @@ If you're into data-visualization, Coin Trader could stream data updates to a Ja
 #### Donations
 BTC: `1LfA1vKzCuH8ajbTWywTM5R6rjGshimTQr`
 
-All proceeds will be used to support this open-source project.  I would love to use donations to set up data collection servers that provide historical data for the Coin Trader community.
+All proceeds will be used to support this open-source project. The next donation goal is to set up data collection servers that provide historical data for the Coin Trader community.
