@@ -3,7 +3,7 @@
 
 ## `Account`
 An `Account` represents _external_ accounting: an `Account` is held with an `Exchange` 
-differs from a `Fund` in a couple ways: `Account`s do not have an `Owner`, and they are reconciled 1-for-1 against external records (account data gathered from XChange). `Account`s generally relate to external holdings, but there may be `Account`s attached to `Exchanges.SELF`, meaning the account is internal to this organizition.
+differs from a `Fund` in a couple ways: `Account`s do not have an `Owner`, and they are reconciled 1-for-1 against external records (account data gathered from XChange). `Account`s generally relate to external holdings, but there may be `Account`s attached to `Exchanges.SELF`, meaning the account is internal to this organization.
 
 ## `Bar`
 The common OHLC or open/high/low/close for a standard duration of time like one minute.  These can be generated from `Trade`s or `Tick`s and are not collected from data providers.
