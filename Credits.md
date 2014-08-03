@@ -1,6 +1,8 @@
 ### Developers
 * Tim Olson, lead
 * Mike Olson
+* Douggie Melville-Clarke
+* Austin Walne
 * Philip Chen
 * Tsung-Yao Hsu
 * @yzernik
