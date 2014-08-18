@@ -7,6 +7,6 @@ If you're into data-visualization, Coin Trader could stream data updates to a Ja
 
 
 #### Donations
-BTC: `1LfA1vKzCuH8ajbTWywTM5R6rjGshimTQr`
+BTC: `1traders357PMCqzo3PLKrGjZgokBoB9F`
 
 All proceeds will be used to support this open-source project. The next donation goal is to set up data collection servers that provide historical data for the Coin Trader community.
