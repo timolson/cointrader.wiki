@@ -2,7 +2,7 @@
 Welcome to the Coin Trader Wiki.  If you don't see what you need here, try searching the Issues.  If you have a question or want help getting set up, just create a new Issue and tag it "Question."
 
 #### Presentation
-Tim is presenting an introduction to Coin Trader at the San Francisco Bitcoin Devs meetup on June 23rd, 2014 at 20/Mission.  See the [event page](http://www.meetup.com/SF-Bitcoin-Devs/events/187096772/) for more info.
+Tim presented an [introduction to Coin Trader](http://youtu.be/JAvcL05nSKw) at the San Francisco Bitcoin Devs meetup.
 
 #### Users
 [[Introduction]]  
