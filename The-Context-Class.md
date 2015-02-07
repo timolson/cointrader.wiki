@@ -37,7 +37,6 @@ public class SaveMarketData {
 The `@When` clause may be any valid Esper statement, and the binding expects one method argument for each column in the result set.
 
 ### Module Esper Files
-NOTE: CURRENTLY BROKEN
 When a module class is loaded, the `Context` searches the class path for a resource which has the same base filename as the module class but with an extension of `.epl`.  If such a file exists, the `Context` will load it as an Esper EPL file.  Any EPL statements which carry the `@IntoMethod` annotation will be bound to the module class's method by the same name.  For example:
 
 `/org/foo/MyModuleName.epl`
