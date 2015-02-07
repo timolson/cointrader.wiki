@@ -2,7 +2,7 @@
 
 You can build OHLC bars like this:
 
-`cointrader-esper.cfg.xml`:
+cointrader-esper.cfg.xml:
 ```
 <plugin-view factory-class="org.cryptocoinpartners.esper.OHLCBarPlugInViewFactory" name="ohlcbar" namespace="custom"/>
 ```
