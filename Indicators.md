@@ -25,6 +25,8 @@ select * from OHLCShortWindow as ohlc
 
 #### TA-Lib
 
+Coin Trader incorporates [TA-Lib](http://ta-lib.org/) which provides many indicators.
+
 First set up OHLC bars as above.
 
 `cointrader-esper.cfg.xml`:
