@@ -3,13 +3,13 @@
 
 ## `Account`
 An `Account` represents _external_ accounting: an `Account` is held with an `Exchange` 
-differs from a `Fund` in a couple ways: `Account`s do not have an `Owner`, and they are reconciled 1-for-1 against external records (account data gathered from XChange). `Account`s generally relate to external holdings, but there may be `Account`s attached to `Exchanges.SELF`, meaning the account is internal to this organization.
+differs from a `Fund` in a couple ways: `Account`s do not have an `Owner`, and they are reconciled 1-for-1 against external records (account data gathered from XChange). `Account`s generally relate to balances on exchanges, but there may be `Account`s attached to `Exchanges.SELF`, meaning the account is internal to this organization.
 
 ## `Bar`
 The common OHLC or open/high/low/close for a standard duration of time like one minute.  These can be generated from `Trade`s or `Tick`s and are not collected from data providers.
 
 ## `Book`
-All the `Bid`s and `Ask`s for a `Market` at a given point in time.  `Book`s are one of the two main types of `MarketData` we collect from the `Market`s, the other being `Trade`s.
+All the `Bid`s and `Ask`s for a `Market` at a given point in time.  `Book`s are one of the two main types of `MarketData` we collect, the other being `Trade`s.
 
 ## `Context`
 This is the main hub of Coin Trader.  A `Context` has an `Esper` instance, and it also provides dependency injection for any instances attached to the `Context`  It also holds a `Configuration` instance.  All operations in Coin Trader are modeled as the creation of a `Context` followed by attaching various modules to the `Context`.  When a module class is attached, any @When annotations it has are bound to the `Esper` instance, and any `@Inject` fields in the module class are populated with instances of the correct type which are already attached to this `Context`.
@@ -50,7 +50,7 @@ A `Listing` has a symbol but is not related to an `Exchange`.  Generally, it rep
 Every `Listing` has a `baseFungible` and a `quoteFungible`.  The `baseFungible` is what you are buying/selling and the `quoteFungible` is used for payment.  For currency pairs, these are both currencies: The `Listing` for `BTC.USD` has a `baseFungible` of `Currencies.BTC` and a `quoteFungible` of `Currencies.USD`.  A `Listing` for a Japan-based stock would have the `baseFungible` be the stock like `Stocks.SONY` (stocks are not implemented) and the `quoteFungible` would be `Currencies.JPY`
 
 ## `Market`
-A `Market` represents a `Listing` (BTC.USD) on a specific `Exchange` (BITSTAMP), and this is the primary class for tradeable securities.  Note that using a `Market` instead of a `Listing` allows us to differentiate between prices for the same security on different `Exchange`s, facilitating arbitrage.
+A `Market` represents a `Listing` (BTC.USD) on a specific `Exchange` (BITSTAMP), and this is the primary class for tradeable securities.  Note that using a `Market` instead of a `Listing` facilitates arbitrage by differentiating prices for the same security on different `Exchange`s.
 
 ## `MarketData`
 `MarketData` is the parent class of `Trade`, `Book`, `Tick`, and `Bar`, and it represents any information which is joined to a `Market`  In the future, for example, we could support news feeds by subclassing `MarketData`.  See `RemoteEvent` for notes on event timings.
@@ -71,7 +71,7 @@ A Position is a `DiscreteAmount` of a `Fungible`.  All `Positions` have both an 
 Many `Event`s, like `MarketData`s, happen remotely.  `RemoteEvent` allows us to record the time we received an event separately from the time the event happened.  The standard `Event.getTime()` field returns the time the event originally occured, and additionally, `RemoteEvent.getTimeReceived()` records the first instant we heard about the event in the Coin Trader system.  This will help us to understand transmission and processing delays between the markets and our trading clients.
 
 ## `SpecificOrder`
-A `SpecificOrder` specifies a `Market` and a volume, and may optionally specify a price limit (stop and stop-limit orders are not supported yet).  `SpecificOrder`s carry the intent of immediate placement as-is, without breaking the order apart or routing it to alternative `Market`s.  See [`GeneralOrder`](#generalorder)
+A `SpecificOrder` specifies a `Market` and a volume, and may optionally specify a price limit.  `SpecificOrder`s carry the intent of immediate placement as-is, without breaking the order apart or routing it to alternative `Market`s.  See [`GeneralOrder`](#generalorder)
 
 ## `Stake`
 `Stake`s record ownership in a `Fund` by an `Owner`
@@ -83,4 +83,4 @@ Represents an approach to trading.  Every `Strategy` has a corresponding `Fund` 
 `Tick` reports instantaneous snapshots of the last trade price, current spread, and total volume during the `Tick`'s time window.  It is not a single `Trade` but a window in time when one or more `Trade`s may happen.  `Tick`s may be generated from a stream of `Trade`s and `Book`s, and `Tick`s are not collected from data providers.  To generate `Tick`s from `Trade` and `Book` data, attach a `TickWindow` to your `Context`.
 
 ## `Trade`
-This is the most useful kind of `MarketData` to generate.  It describes a single transaction: the time, `Market`, price, and volume.
+`Trade` describes a single transaction: the time, `Market`, price, and volume.
