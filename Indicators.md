@@ -1,4 +1,4 @@
-# OHLC Bars
+#### OHLC Bars
 
 Coin Trader incorporates [TA-Lib](http://ta-lib.org/) which provides many indicators.  To set it up, you need to enable the first create your desired OHLC bars in an Esper named window.
 
@@ -22,6 +22,10 @@ select * from Trade.custom:ohlcbar(timestamp, priceCountAsDouble, market);
 ```
 select * from OHLCShortWindow as ohlc 
 ```
+
+#### TA-Lib
+
+First set up OHLC bars as above.
 
 `cointrader-esper.cfg.xml`:
 ```
