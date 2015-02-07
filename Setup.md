@@ -15,7 +15,7 @@ _This is mysql root not system root_
 You're done!  Now you might want to:
 * Start a process to save market data in the db:  
 `./cointrader.sh save-data &`
-* Run the Console  
+* Run the [[Console|Console-Commands]]  
 `./cointrader.sh console`
 
 Continue to [[Run Modes]]
