@@ -7,7 +7,7 @@ _This is mysql root not system root_
 5. `git clone https://github.com/timolson/cointrader.git`
 6. `cd cointrader`
 7. Install JEP lib to local maven repo
-`mvn install:install-file -Dfile= epo/org/python/pypi/jep/3.6.1/jep-3.6.1.jar -DgroupId=org.python.pypi -DartifactId=jep -Dversion=3.6.1 -Dpackaging=jar`
+`mvn install:install-file -Dfile= repo/org/python/pypi/jep/3.6.1/jep-3.6.1.jar -DgroupId=org.python.pypi -DartifactId=jep -Dversion=3.6.1 -Dpackaging=jar`
 8. Build with Maven  
 `mvn`
 9. _Optional:_ Create a file `cointrader.properties` in the current directory.  You may configure additional settings here, like a database username and password.  See [cointrader-default.properties](https://github.com/timolson/cointrader/blob/master/cointrader-default.properties).
