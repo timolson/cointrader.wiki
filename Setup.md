@@ -7,7 +7,7 @@ _This is mysql root not system root_
 5. `git clone https://github.com/timolson/cointrader.git`
 6. `cd cointrader`
 7. Install JEP lib to local maven repo
-`mvn install:install-file -Dfile= repo/org/python/pypi/jep/3.6.1/jep-3.6.1.jar -DgroupId=org.python.pypi -DartifactId=jep -Dversion=3.6.1 -Dpackaging=jar`
+`mvn install:install-file -Dfile=repo/org/python/pypi/jep/3.6.1/jep-3.6.1.jar -DgroupId=org.python.pypi -DartifactId=jep -Dversion=3.6.1 -Dpackaging=jar`
 or if on windows
 ```installed JEP using pip: pip install jep (NOTE: I used the latest available version 3.6.4 - https://pypi.python.org/pypi/jep)
 created repo\org\python\pypi\jep\3.6.4
