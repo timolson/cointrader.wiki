@@ -1,4 +1,4 @@
-1. [Install Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+1. [Install Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. [Install Maven](http://maven.apache.org/download.cgi)
 3. [Install MySql](http://dev.mysql.com/downloads/mysql/)
 4. Create a database using  
