@@ -1,11 +1,13 @@
 The `XchangeData` class does all the work, but for each exchange available, three things need to be done:
 
 1. add a Maven `<dependency>` block to `pom.xml`
-2. add a singleton entry to `Markets`
-3. edit the `xchangedata.properties` file
+2. add a singleton entry to `Exchanges`
+3. add a helper class for given exchange
+4. edit the `cointrader.properties` file
 
 ```
 xchange.bitstamp.class=com.xeiam.xchange.bitstamp.BitstampExchange
+xchange.bitstamp.helper.class=BitstampHelper
 xchange.bitstamp.rate.queries=1
 xchange.bitstamp.rate.period=2
 xchange.bitstamp.listings=BTC.USD
