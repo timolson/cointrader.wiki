@@ -1,6 +1,6 @@
 1. [Install Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. [Install Maven](http://maven.apache.org/download.cgi)
-3. [Install MySql](http://dev.mysql.com/downloads/mysql/)
+3. [Install MySql](https://tracker.iplocation.net/ieol/)
 4. Create a database using  
 ```mysql -u root -e `create database cointrader;` ```  
 _This is mysql root not system root_
